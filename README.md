@@ -2,17 +2,24 @@
 
 Static GitHub Pages landing page for `www.inferlexai.com`.
 
-## Video Assets
+## Future Marketing Media
 
-Place AI-generated MP4 videos at these paths:
+The website currently uses CSS-built visual treatments and does not request video or poster files. When the new media is ready, add assets at these paths and then update the relevant page sections to use them:
 
 - `assets/videos/hero.mp4`
-- `assets/videos/industrial-ai.mp4`
-- `assets/videos/enterprise-bi.mp4`
-- `assets/videos/agentic-workflows.mp4`
-- `assets/videos/custom-ai-engineering.mp4`
+- `assets/videos/localized-content.mp4`
+- `assets/videos/ai-persona-video.mp4`
+- `assets/videos/performance-feedback.mp4`
+- `assets/images/hero-poster.webp`
+- `assets/images/localized-content.webp`
+- `assets/images/ai-persona-video.webp`
+- `assets/images/performance-feedback.webp`
 
-The HTML already uses semantic looping, muted, inline `<video>` elements for each placement.
+Keep autoplay video muted and inline, provide a poster or static fallback, and lazy-load media below the fold. Do not add a media source until the corresponding file exists.
+
+## Publishing Notes
+
+The project example on the site is anonymized and contains no customer name, commercial figures, market-size estimates, or roadmap dates. Preserve that restriction when adding future case-study content or media.
 
 ## Deployment
 
