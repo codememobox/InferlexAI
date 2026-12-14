@@ -81,27 +81,10 @@
   <main id="main" class="page-shell">
     <section class="page-panel is-active" data-page="introduction">
       <section class="hero section-pad">
-        <div class="hero-visual" aria-hidden="true">
-          <div class="visual-glow"></div>
-          <div class="visual-product">
-            <span class="visual-product-mark"></span>
-            <span class="visual-product-line"></span>
-            <span class="visual-product-line short"></span>
-          </div>
-          <div class="visual-content-card listing">
-            <span class="visual-card-label" data-i18n="intro.visualListing">Product listing</span>
-            <span class="visual-card-lines"></span>
-          </div>
-          <div class="visual-content-card social">
-            <span class="visual-card-label" data-i18n="intro.visualSocial">Social content</span>
-            <span class="visual-card-lines"></span>
-          </div>
-          <div class="visual-content-card video">
-            <span class="visual-card-label" data-i18n="intro.visualVideo">Video concept</span>
-            <span class="visual-card-lines"></span>
-          </div>
-          <div class="visual-connector"></div>
-        </div>
+        <video class="hero-video" autoplay loop muted playsinline poster="assets/images/hero-poster.webp" aria-hidden="true">
+          <source src="assets/videos/hero.mp4" type="video/mp4">
+        </video>
+        <div class="hero-overlay" aria-hidden="true"></div>
         <div class="hero-content reveal">
           <p class="eyebrow" data-i18n="intro.heroEyebrow">GenAI marketing for cross-border commerce</p>
           <h1 data-i18n="intro.heroTitle">Turn product knowledge into market-ready content.</h1>
@@ -149,8 +132,10 @@
         </div>
 
         <div class="service-grid">
-          <article class="service-card capability-card reveal">
-            <div class="capability-art listing-art" aria-hidden="true"><span></span><i></i><i></i><i></i></div>
+          <article class="service-card reveal">
+            <video autoplay loop muted playsinline preload="none" poster="assets/images/localized-content.webp" aria-hidden="true">
+              <source src="assets/videos/localized-content.mp4" type="video/mp4">
+            </video>
             <div class="service-content">
               <span>01</span>
               <h3 data-i18n="services.card1Title">Product listings</h3>
@@ -158,8 +143,10 @@
             </div>
           </article>
 
-          <article class="service-card capability-card reveal">
-            <div class="capability-art ad-art" aria-hidden="true"><span></span><i></i></div>
+          <article class="service-card reveal">
+            <video autoplay loop muted playsinline preload="none" poster="assets/images/ad-copy.webp" aria-hidden="true">
+              <source src="assets/videos/ad-copy.mp4" type="video/mp4">
+            </video>
             <div class="service-content">
               <span>02</span>
               <h3 data-i18n="services.card2Title">Ad copy</h3>
@@ -167,8 +154,10 @@
             </div>
           </article>
 
-          <article class="service-card capability-card reveal">
-            <div class="capability-art social-art" aria-hidden="true"><span></span><span></span><span></span></div>
+          <article class="service-card reveal">
+            <video autoplay loop muted playsinline preload="none" poster="assets/images/social-content.webp" aria-hidden="true">
+              <source src="assets/videos/social-content.mp4" type="video/mp4">
+            </video>
             <div class="service-content">
               <span>03</span>
               <h3 data-i18n="services.card3Title">Social content</h3>
@@ -177,7 +166,9 @@
           </article>
 
           <article class="service-card reveal">
-            <div class="capability-art persona-art" aria-hidden="true"><span></span><i></i></div>
+            <video autoplay loop muted playsinline preload="none" poster="assets/images/ai-persona-video.webp" aria-hidden="true">
+              <source src="assets/videos/ai-persona-video.mp4" type="video/mp4">
+            </video>
             <div class="service-content">
               <span>04</span>
               <h3 data-i18n="services.card4Title">AI-persona video concepts</h3>
@@ -217,7 +208,11 @@
             <p data-i18n="approach.step4Copy">Keep people in control and use available content feedback to inform future customer and message hypotheses.</p>
           </article>
         </div>
-
+        <figure class="flow-figure reveal">
+          <video autoplay loop muted playsinline preload="none" poster="assets/images/performance-feedback.webp" aria-hidden="true">
+            <source src="assets/videos/performance-feedback.mp4" type="video/mp4">
+          </video>
+        </figure>
         <p class="workflow-note" data-i18n="approach.note">Channel availability, data access, and automation are confirmed for each engagement; this workflow does not imply live integrations.</p>
       </section>
     </section>

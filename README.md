@@ -2,20 +2,18 @@
 
 Static GitHub Pages landing page for `www.inferlexai.com`.
 
-## Future Marketing Media
+## Marketing Media
 
-The website currently uses CSS-built visual treatments and does not request video or poster files. When the new media is ready, add assets at these paths and then update the relevant page sections to use them:
+The website uses `.webp` poster/fallback images paired with muted, inline looping `.mp4` videos (with offscreen videos lazy-loaded via `preload="none"`):
 
-- `assets/videos/hero.mp4`
-- `assets/videos/localized-content.mp4`
-- `assets/videos/ai-persona-video.mp4`
-- `assets/videos/performance-feedback.mp4`
-- `assets/images/hero-poster.webp`
-- `assets/images/localized-content.webp`
-- `assets/images/ai-persona-video.webp`
-- `assets/images/performance-feedback.webp`
+- `assets/videos/hero.mp4` + `assets/images/hero-poster.webp`
+- `assets/videos/localized-content.mp4` + `assets/images/localized-content.webp`
+- `assets/videos/ad-copy.mp4` + `assets/images/ad-copy.webp`
+- `assets/videos/social-content.mp4` + `assets/images/social-content.webp`
+- `assets/videos/ai-persona-video.mp4` + `assets/images/ai-persona-video.webp`
+- `assets/videos/performance-feedback.mp4` + `assets/images/performance-feedback.webp`
 
-Keep autoplay video muted and inline, provide a poster or static fallback, and lazy-load media below the fold. Do not add a media source until the corresponding file exists.
+You can replace any of the `.mp4` files with AI-generated video renders at the same paths without changing the HTML.
 
 ## Publishing Notes
 
