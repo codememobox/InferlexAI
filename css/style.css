@@ -645,7 +645,7 @@ h3 {
 }
 
 .service-card video.persona-video {
-  object-position: center 20%;
+  object-position: center top;
 }
 
 .service-card:not(.capability-card) .service-content {
