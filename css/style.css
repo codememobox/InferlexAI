@@ -644,6 +644,10 @@ h3 {
   opacity: 0.68;
 }
 
+.service-card video.persona-video {
+  object-position: center 20%;
+}
+
 .service-card:not(.capability-card) .service-content {
   position: absolute;
   left: 0;
